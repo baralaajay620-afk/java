@@ -1,5 +1,5 @@
 /**
- * SAST Test File 2 — Command Injection + XXE + Insecure Deserialization
+ * SAST Test File 2 — Command Injection + XX + Insecure Deserialization
  * Vulnerabilities: CWE-78, CWE-611, CWE-502, CWE-918
  */
 

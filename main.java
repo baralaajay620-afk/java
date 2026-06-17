@@ -1,6 +1,5 @@
 /**
  * SAST Test File 2 — Command Injection + XXE + Insecure Deserialization
- * Vulnerabilities: CWE-78, CWE-611, CWE-502, CWE-918
  */
 
 import java.io.*;
@@ -13,9 +12,7 @@ import java.lang.Runtime;
 
 public class VulnerableService {
 
-    // CWE-798: Hardcoded credentials
-    private static final String ADMIN_PASSWORD = "admin@1234";
-    private static final String DB_CONN_STRING = "jdbc:mysql://prod-db:3306/app?user=root&password=rootpass";
+
 
     // CWE-78: Command Injection via Runtime.exec with user input
     public static String pingHost(String hostname) throws Exception {
